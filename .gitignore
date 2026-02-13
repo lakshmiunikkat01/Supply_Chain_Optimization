@@ -8,3 +8,5 @@ venv/
 *.log
 *.tmp
 *.sol
+data/retail_orders.xlsx
+
