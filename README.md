@@ -132,5 +132,3 @@ Run the model: python model.py
 
 
 
-Install dependencies:
-
